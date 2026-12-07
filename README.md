@@ -16,7 +16,7 @@
 ### About Me
 
 - Aspiring Data Professional | Analytics • Engineering • AI
-- SQL • Python • Power BI • ML • GenAI
+- SQL • Python • Power BI • PySpark • Databricks
 
 ---
 
