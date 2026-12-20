@@ -26,8 +26,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Analytics &amp; BI</h4>
+    <th align="left" width="26%">Domain</th>
+    <th align="left">Tools</th>
+  </tr>
+  <tr>
+    <td><b> Analytics &amp; BI</b></td>
+    <td>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
       <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
       <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white"/>
@@ -35,8 +39,10 @@
       <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
       <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square"/>
     </td>
-    <td width="50%" valign="top">
-      <h4>🐍 Python &amp; Data Libraries</h4>
+  </tr>
+  <tr>
+    <td><b> Python &amp; Data Libraries</b></td>
+    <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
@@ -45,15 +51,17 @@
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h4> Databases &amp; SQL</h4>
+    <td><b> Databases &amp; SQL</b></td>
+    <td>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
     </td>
-    <td valign="top">
-      <h4> Data Engineering</h4>
+  </tr>
+  <tr>
+    <td><b> Data Engineering</b></td>
+    <td>
       <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
       <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
       <img src="https://img.shields.io/badge/ETL_Pipelines-2E9EF7?style=flat-square"/>
@@ -62,38 +70,28 @@
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h4> AI &amp; Machine Learning</h4>
+    <td><b> AI &amp; Machine Learning</b></td>
+    <td>
       <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
       <img src="https://img.shields.io/badge/Librosa-8E44AD?style=flat-square"/>
     </td>
-    <td valign="top">
-      <h4> Dev Tools</h4>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-      <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white"/>
-    </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h4> Currently Exploring</h4>
+    <td><b> Currently Exploring</b></td>
+    <td>
       <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
       <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
       <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
     </td>
   </tr>
 </table>
 
 ---
----
 
-### Coding & Data Profiles
+###  Coding & Data Profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/prthm108/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
