@@ -91,16 +91,6 @@
 </table>
 
 ---
-
-### Data Workflow I Follow
-
-<p align="center">
-  <img src="https://img.shields.io/badge/1%20Ingest-API%20%2F%20CSV-2E9EF7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/2%20Clean-Pandas%20%2F%20SQL-7C4DFF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/3%20Model-Raw%20%E2%86%92%20Stg%20%E2%86%92%20Mart-E91E63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/4%20Visualize-Power%20BI%20%2F%20Tableau-F2C811?style=for-the-badge&logoColor=black"/>
-</p>
-
 ---
 
 ### Coding & Data Profiles
